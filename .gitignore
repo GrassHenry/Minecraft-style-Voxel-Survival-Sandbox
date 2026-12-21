@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+e2e/test-results/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug and logs
+*.log
+npm-debug.log*
+
+# Temporary files
+/tmp/
+*.tmp
+quick-check.mjs
+
+# Vite cache
+node_modules/.vite/
+
+# Screenshots (from tests)
+screenshots/
+__screenshots__/
